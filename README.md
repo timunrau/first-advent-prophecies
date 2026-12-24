@@ -4,7 +4,7 @@ A Christmas Bible study with a chronological Gospel reading plan and a searchabl
 
 ## Christmas reading plan
 
-**The Christmas story, in order** opens with John 1:1–18 as a prologue on the Word becoming flesh. Twelve readings from Matthew and Luke then follow the announcements leading up to Jesus’ birth, his birth in Bethlehem, and his early years. The Gospel accounts overlap, and the exact sequence of some events is uncertain.
+**The Christmas story** opens with John 1:1–18 as a prologue on the Word becoming flesh. Twelve readings from Matthew and Luke then follow the announcements leading up to Jesus’ birth, his birth in Bethlehem, and his early years. The Gospel accounts overlap, and the exact sequence of some events is uncertain.
 
 ## Prophecy and foreshadowing
 
@@ -26,7 +26,7 @@ The readings, complete study, and links work with JavaScript disabled. Search an
 
 Suggest corrections or additions by opening a pull request. Please cite the relevant Old Testament (OT) and New Testament (NT) references. [GitHub repository](https://github.com/timunrau/first-advent-prophecies)
 
-The supplied transcription in `content.tsv` records the original wording, references, and order. Its fields are delimited by pipes. The page content is maintained in `index.html`. When editing the page, check the displayed references against the linked passages.
+Maintain the study rows and key passages together in `content.tsv` and `index.html`. Separate fields with pipes and multiple references in one field with semicolons. Check that each displayed reference matches its link. See the [Scripture audit](SCRIPTURE-AUDIT.md) for the review of the supplied entries in their original order.
 
 ## Deploy to GitHub Pages
 
