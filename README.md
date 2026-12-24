@@ -4,7 +4,7 @@ A Christmas Bible study with a Gospel reading plan grouped by event and a study 
 
 ## Christmas reading plan
 
-**The Christmas story** opens with John 1:1–18 on the Word becoming flesh, followed by Luke’s Gospel preface (Luke 1:1–4) and both genealogies (Matthew 1:1–17 and Luke 3:23–38) as background readings. Luke records his genealogy later in his Gospel. The plan covers every verse of Matthew 1–2 and Luke 1–2, bringing related passages together from the announcements through Jesus’ visit to the temple at age twelve. The timing of some scenes across the accounts is uncertain.
+**The Christmas story** opens with John 1:1–18 on the Word becoming flesh, followed by both genealogies (Matthew 1:1–17 and Luke 3:23–38) as background readings. Luke records his genealogy later in his Gospel. The plan covers every verse of Matthew 1–2 and Luke 1:5–2:52, bringing related passages together from the announcements through Jesus’ visit to the temple at age twelve. The timing of some scenes across the accounts is uncertain.
 
 ## Prophecy and foreshadowing
 

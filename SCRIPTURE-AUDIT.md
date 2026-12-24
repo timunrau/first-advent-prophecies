@@ -136,7 +136,7 @@ The numbered study entries follow the original order and match the line numbers 
 
 ## Christmas readings in the original plan
 
-This inventory documents the original prologue and 12 readings. The expanded plan covers all of Matthew 1–2 and Luke 1–2, opens with John 1:1–18, and reads Luke 3:23–38 alongside Matthew’s genealogy as background. See the [current reading plan](README.md#christmas-reading-plan).
+This inventory documents the original prologue and 12 readings. The expanded plan covers all of Matthew 1–2 and Luke 1:5–2:52, opens with John 1:1–18, and reads Luke 3:23–38 alongside Matthew’s genealogy as background. See the [current reading plan](README.md#christmas-reading-plan).
 
 **Prologue. Opening: the Word became flesh** (John 1:1-18). Verse 14 supplies the title, and the prologue frames the Word’s becoming flesh with his life with God and John’s witness.
 
