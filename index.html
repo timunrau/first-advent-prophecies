@@ -1,0 +1,2126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#451a20">
+  <meta name="description" content="Read the Christmas story across the Gospels and explore the prophecies of the first advent of Jesus Christ.">
+  <title>First Advent Prophecies</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f6efe3;
+      --sheet: #fffaf1;
+      --ink: #292019;
+      --muted: #625346;
+      --rule: #d9c9b3;
+      --oxblood: #752d34;
+      --burgundy: #451a20;
+      --gold: #ebc691;
+      --evergreen: #284c3e;
+      --sage: #e8eee5;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1rem/1.55 var(--sans);
+    }
+    a { color: var(--oxblood); text-underline-offset: .19em; }
+    a:hover { text-decoration-thickness: .13em; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    h1, h2, h3, p { margin: 0; }
+    .wrap { width: min(74rem, calc(100% - 3rem)); margin-inline: auto; }
+    .skip {
+      position: absolute;
+      z-index: 2;
+      top: .75rem;
+      left: .75rem;
+      padding: .55rem .85rem;
+      background: var(--sheet);
+      transform: translateY(-180%);
+    }
+    .skip:focus { transform: none; }
+    .masthead {
+      border-top: 4px solid var(--oxblood);
+      border-bottom: 1px solid var(--rule);
+    }
+    .masthead .wrap, footer .wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: .25rem 1.25rem;
+      padding-block: .5rem;
+    }
+    .imprint, .utility-link, .label {
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .imprint { display: flex; align-items: center; gap: .7rem; color: var(--muted); }
+    .imprint span { color: var(--oxblood); font-size: 1.35rem; line-height: 1; }
+    .utility-link { display: inline-flex; align-items: center; min-height: 44px; gap: .5rem; }
+    .masthead nav, .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0 1.25rem;
+    }
+    .hero {
+      overflow: hidden;
+      background: radial-gradient(ellipse at 78% 48%, #692d33, transparent 67%), var(--burgundy);
+      color: var(--sheet);
+      border-bottom: 4px double #b18760;
+    }
+    .hero .wrap {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(13rem, .54fr);
+      align-items: center;
+      min-height: 25rem;
+      padding-block: clamp(3.5rem, 7vw, 6.25rem);
+    }
+    .hero-copy { position: relative; z-index: 1; }
+    .hero .label { color: var(--gold); display: flex; align-items: center; gap: .8rem; }
+    .hero .label::before { content: ""; width: 2rem; border-top: 1px solid; }
+    h1 {
+      margin-block: .8rem 1.15rem;
+      font: 400 clamp(3.1rem, 7.2vw, 6.6rem)/.96 var(--serif);
+      letter-spacing: -.055em;
+    }
+    h1 em { display: block; color: var(--gold); font-weight: 400; }
+    .hero-intro {
+      max-width: 34rem;
+      color: #f1deca;
+      font: 1.18rem/1.55 var(--serif);
+    }
+    .hero a { color: var(--gold); }
+    .hero-actions { margin-top: 1.35rem; gap: .45rem 1.25rem; }
+    .hero .reading-action {
+      padding: .4rem .9rem;
+      background: var(--gold);
+      color: var(--burgundy);
+      border-radius: .2rem;
+      text-decoration: none;
+    }
+    .hero .reading-action:hover { background: var(--sheet); text-decoration: underline; }
+    .hero .reading-action:focus-visible { outline-color: var(--gold); }
+    .plate {
+      position: relative;
+      justify-self: center;
+      width: min(100%, 20rem);
+      aspect-ratio: 1;
+      display: grid;
+      place-items: center;
+      border: 1px solid #ebc69163;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .plate::before, .plate::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+    }
+    .plate::before { inset: 5%; border: 1px dashed #ebc69163; }
+    .plate::after { inset: 15%; border: 1px solid #ebc69138; }
+    .rays {
+      position: absolute;
+      inset: 21%;
+      border-radius: 50%;
+      background: repeating-conic-gradient(from 0deg, #ebc69145 0deg 1deg, transparent 1deg 12deg);
+      mask-image: radial-gradient(transparent 21%, #000 70%, transparent 71%);
+    }
+    .star {
+      width: 43%;
+      height: 63%;
+      background: linear-gradient(130deg, #fff0c9, #e7bd82 65%, #aa7550);
+      clip-path: polygon(50% 0, 58% 41%, 77% 31%, 66% 45%, 100% 50%, 66% 55%, 77% 69%, 58% 59%, 50% 100%, 42% 59%, 23% 69%, 34% 55%, 0 50%, 34% 45%, 23% 31%, 42% 41%);
+    }
+    .christmas {
+      margin-block: clamp(2rem, 5vw, 4.5rem) 0;
+      padding: clamp(1rem, 4vw, 3rem);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--evergreen);
+      background: var(--sheet);
+      scroll-margin-top: 1rem;
+    }
+    .christmas .study-heading { color: var(--evergreen); }
+    .reading-note { max-width: 60ch; margin-top: .75rem; color: var(--muted); }
+    .prologue {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0 1.25rem;
+      margin: 1.5rem 0 1rem;
+      padding: .65rem 1rem;
+      border-left: 3px solid var(--evergreen);
+      background: var(--sage);
+    }
+    .prologue h3 { color: var(--evergreen); font: 700 1.18rem/1.3 var(--serif); }
+    .prologue a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
+    .readings {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(1rem, 4vw, 3rem);
+      margin: 0;
+      padding: 0 0 0 1.7rem;
+    }
+    .readings li::marker { color: var(--evergreen); font-size: .85rem; font-weight: 700; }
+    .readings a {
+      display: block;
+      height: 100%;
+      min-height: 44px;
+      padding: .85rem .35rem .85rem .25rem;
+      border-bottom: 1px solid var(--rule);
+      text-decoration: none;
+    }
+    .readings a:hover { background: var(--paper); }
+    .readings a:focus-visible { outline-offset: 2px; }
+    .reading-scene { display: block; color: var(--ink); font: 700 1.13rem/1.3 var(--serif); }
+    .reading-reference { display: block; margin-top: .25rem; font-size: .91rem; text-decoration: underline; }
+    .study-layout {
+      display: grid;
+      grid-template-columns: 15rem minmax(0, 1fr);
+      align-items: start;
+      gap: clamp(1.75rem, 4vw, 4rem);
+      padding-block: clamp(2.25rem, 5vw, 4.25rem);
+    }
+    .contents {
+      position: sticky;
+      top: 1rem;
+      max-height: calc(100dvh - 2rem);
+      overflow-y: auto;
+      padding: .3rem .3rem .3rem .2rem;
+    }
+    .contents h2 {
+      padding-bottom: .7rem;
+      color: var(--muted);
+      border-bottom: 1px solid var(--rule);
+    }
+    .contents ul { list-style: none; margin: .5rem 0 0; padding: 0; }
+    .contents a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: .35rem .6rem;
+      border-left: 2px solid transparent;
+      color: var(--ink);
+      font-size: .88rem;
+      text-decoration: none;
+    }
+    .contents a:hover, .contents a[aria-current="location"] {
+      color: var(--oxblood);
+      background: #eee2d0;
+      border-left-color: var(--oxblood);
+      text-decoration: underline;
+    }
+    .contents .passage-link { border-top: 1px solid var(--rule); margin-top: .45rem; padding-top: .45rem; }
+    .contents .passage-link a { color: var(--oxblood); font-weight: 650; }
+    .study-heading { font: 400 clamp(2.15rem, 4.5vw, 3.75rem)/1.06 var(--serif); letter-spacing: -.045em; }
+    .filter {
+      margin-block: 1.45rem 2rem;
+      padding: 1rem;
+      background: var(--sheet);
+      border: 1px solid var(--rule);
+    }
+    .fields {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .75fr) auto;
+      align-items: end;
+      gap: .75rem;
+    }
+    .field { display: grid; gap: .35rem; min-width: 0; }
+    .field .label { color: var(--muted); }
+    input, select, button {
+      min-height: 44px;
+      border: 1px solid #ad9a84;
+      border-radius: .2rem;
+      color: var(--ink);
+      font: inherit;
+    }
+    input, select { width: 100%; min-width: 0; padding: .45rem .65rem; background: var(--sheet); }
+    input::placeholder { color: var(--muted); }
+    button { padding: .45rem .85rem; background: var(--paper); cursor: pointer; }
+    button:hover { background: #eee2d0; }
+    #search-status { margin-top: .65rem; color: var(--muted); font-size: .85rem; }
+    .study-note {
+      max-width: 72ch;
+      margin-block: 1rem 1.5rem;
+      border-left: 3px solid var(--evergreen);
+      padding: .65rem .85rem;
+      background: var(--sage);
+      color: var(--evergreen);
+      font-size: .9rem;
+    }
+    .study-section { margin-block: 0 2.25rem; scroll-margin-top: 1.1rem; }
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      border-block: 1px solid var(--rule);
+      padding: .75rem clamp(.75rem, 2vw, 1.35rem);
+      background: var(--sage);
+      color: var(--evergreen);
+      font: 400 clamp(1.45rem, 3.4vw, 2.15rem)/1.16 var(--serif);
+      letter-spacing: -.025em;
+    }
+    .section-heading::before { content: ""; width: 1.25rem; height: 1px; background: var(--oxblood); flex: none; }
+    .study-section:target .section-heading { border-color: var(--oxblood); color: var(--oxblood); }
+    .entries { list-style: none; padding: 0; margin: 0; border-inline: 1px solid var(--rule); }
+    .entry {
+      overflow-wrap: anywhere;
+      border-bottom: 1px solid var(--rule);
+      padding: 1rem clamp(.75rem, 2vw, 1.35rem);
+      background: var(--sheet);
+    }
+    .entry:nth-child(even) { background: #fbf4e9; }
+    .entry h4 { margin: 0; font: 700 1.19rem/1.35 var(--serif); }
+    .entry p { margin-top: .4rem; }
+    .references {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: .65rem 1rem;
+      margin: .8rem 0 0;
+    }
+    .references dt { color: var(--muted); font-size: .76rem; font-weight: 700; }
+    .references dd { margin: .18rem 0 0; color: var(--oxblood); }
+    .passages .section-heading { background: #f0dfc8; color: var(--burgundy); }
+    .passages .entry p { color: var(--muted); }
+    footer { border-top: 1px solid var(--rule); }
+    footer p { color: var(--muted); font: 1.06rem/1.4 var(--serif); }
+    @media (max-width: 50rem) {
+      .study-layout { display: block; }
+      .contents { position: static; max-height: none; overflow: visible; margin-bottom: 2rem; }
+      .contents ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contents .passage-link { grid-column: 1 / -1; }
+    }
+    @media (max-width: 38rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .hero .wrap { display: block; min-height: 0; }
+      .hero-copy { max-width: 20rem; }
+      .plate { width: 12rem; position: absolute; right: -5rem; top: .65rem; opacity: .28; }
+      .readings { grid-template-columns: minmax(0, 1fr); }
+      .fields { grid-template-columns: minmax(0, 1fr) auto; }
+      .field:first-child { grid-column: 1 / -1; }
+    }
+    @media print {
+      .masthead, .contents, .filter, .skip, .plate, .hero-actions, footer { display: none; }
+      body, .hero, .entry, .entry:nth-child(even) { background: white; color: black; }
+      .hero .wrap { display: block; min-height: 0; padding-block: 1rem; }
+      .hero .label, .hero-intro, h1 em { color: black; }
+      h1 { font-size: 34pt; }
+      .study-layout { display: block; padding-block: 1rem; }
+      .christmas { margin-top: 1rem; padding: 1rem; }
+      .readings li, .prologue, .entry { break-inside: avoid; }
+      .section-heading { break-after: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main-content">Skip to study</a>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="imprint"><span aria-hidden="true">✦</span> Advent Scripture study</p>
+      <nav aria-label="Page navigation">
+        <a class="utility-link" href="#christmas-story">Christmas story</a>
+        <a class="utility-link" href="#key-passages">Key passages <span aria-hidden="true">↘</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="label">A Christmas Bible study</p>
+        <h1>First Advent <em>Prophecies</em></h1>
+        <p class="hero-intro">A Bible study tracing the first coming of Jesus Christ through prophecy, fulfillment, and foreshadowing.</p>
+        <div class="hero-actions">
+          <a class="utility-link reading-action" href="#christmas-story">Read the Christmas story <span aria-hidden="true">↓</span></a>
+          <a class="utility-link" href="#contents">Explore the sections <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="plate" aria-hidden="true">
+        <span class="rays"></span>
+        <span class="star"></span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    <section class="wrap christmas" id="christmas-story" tabindex="-1" aria-labelledby="christmas-heading">
+      <h2 class="study-heading" id="christmas-heading">The Christmas story, in order</h2>
+      <p class="reading-note">Begin with John’s prologue, then follow Jesus’ birth and early years through Matthew and Luke. Their accounts overlap, and this reading order is one way to read them together where the exact sequence is uncertain.</p>
+
+      <div class="prologue">
+        <h3>Opening: the Word became flesh</h3>
+        <a href="https://www.biblegateway.com/passage/?search=John+1%3A1-18&amp;version=KJV">John 1:1–18</a>
+      </div>
+
+      <ol class="readings">
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+1%3A5-25&amp;version=KJV">
+            <span class="reading-scene">Zechariah and the angel</span>
+            <span class="reading-reference">Luke 1:5–25</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+1%3A26-38&amp;version=KJV">
+            <span class="reading-scene">Gabriel visits Mary</span>
+            <span class="reading-reference">Luke 1:26–38</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+1%3A39-56&amp;version=KJV">
+            <span class="reading-scene">Mary visits Elizabeth</span>
+            <span class="reading-reference">Luke 1:39–56</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+1%3A57-80&amp;version=KJV">
+            <span class="reading-scene">John is born</span>
+            <span class="reading-reference">Luke 1:57–80</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Matthew+1%3A18-25&amp;version=KJV">
+            <span class="reading-scene">Joseph’s dream and Jesus’ birth foretold</span>
+            <span class="reading-reference">Matthew 1:18–25</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+2%3A1-7&amp;version=KJV">
+            <span class="reading-scene">Jesus is born in Bethlehem</span>
+            <span class="reading-reference">Luke 2:1–7</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+2%3A8-20&amp;version=KJV">
+            <span class="reading-scene">Angels and shepherds</span>
+            <span class="reading-reference">Luke 2:8–20</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+2%3A21-38&amp;version=KJV">
+            <span class="reading-scene">Jesus is circumcised and presented at the temple</span>
+            <span class="reading-reference">Luke 2:21–38</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A1-12&amp;version=KJV">
+            <span class="reading-scene">The Magi visit</span>
+            <span class="reading-reference">Matthew 2:1–12</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A13-18&amp;version=KJV">
+            <span class="reading-scene">The flight to Egypt and Herod’s violence</span>
+            <span class="reading-reference">Matthew 2:13–18</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A19-23&amp;version=KJV">
+            <span class="reading-scene">The family returns and settles in Nazareth</span>
+            <span class="reading-reference">Matthew 2:19–23</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.biblegateway.com/passage/?search=Luke+2%3A39-52&amp;version=KJV">
+            <span class="reading-scene">Jesus in the temple as a boy</span>
+            <span class="reading-reference">Luke 2:39–52</span>
+          </a>
+        </li>
+      </ol>
+    </section>
+
+    <div class="wrap study-layout">
+      <nav class="contents" id="contents" aria-labelledby="contents-heading" tabindex="-1">
+        <h2 class="label" id="contents-heading">Contents</h2>
+        <ul>
+          <li><a href="#ancestry-and-identity">Ancestry and identity</a></li>
+          <li><a href="#birth-and-childhood">Birth and childhood</a></li>
+          <li><a href="#preparation">Preparation for ministry</a></li>
+          <li><a href="#life-and-ministry">Life and ministry</a></li>
+          <li><a href="#rejection-and-betrayal">Rejection and betrayal</a></li>
+          <li><a href="#trial-and-suffering">Trial and suffering</a></li>
+          <li><a href="#crucifixion-and-atoning-death">Crucifixion and atoning death</a></li>
+          <li><a href="#burial-and-resurrection">Burial and resurrection</a></li>
+          <li><a href="#ascension-and-exaltation">Ascension and exaltation</a></li>
+          <li><a href="#types-and-foreshadowings">Prophetic types and foreshadowings</a></li>
+          <li class="passage-link"><a href="#key-passages">Key passages</a></li>
+        </ul>
+      </nav>
+
+      <section id="study" tabindex="-1" aria-labelledby="study-heading">
+        <h2 class="study-heading" id="study-heading">Prophecy and foreshadowing</h2>
+        <p class="reading-note">Read Old and New Testament passages side by side to trace the first Advent from Jesus’ ancestry and birth through his ministry, death, resurrection, and exaltation.</p>
+        <p class="study-note">These are supplied study connections. Readers differ on which passages they count as messianic prophecy and how they interpret them. Some Old Testament passages speak to an immediate historical setting and are also read as pointing to Christ.</p>
+
+        <form class="filter" role="search" aria-label="Filter the study" hidden>
+          <div class="fields">
+            <div class="field">
+              <label class="label" for="query">Search the study</label>
+              <input id="query" type="search" placeholder="Keyword or Bible reference" autocomplete="off">
+            </div>
+            <div class="field">
+              <label class="label" for="section-filter">Section</label>
+              <select id="section-filter">
+                <option value="">All sections</option>
+              </select>
+            </div>
+            <button type="button" id="clear-filters">Clear</button>
+          </div>
+          <p id="search-status" role="status" aria-atomic="true"></p>
+        </form>
+
+        <section class="study-section" id="ancestry-and-identity" tabindex="-1" aria-labelledby="ancestry-and-identity-heading">
+          <h3 class="section-heading" id="ancestry-and-identity-heading">Ancestry and identity</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Born of the seed of a woman</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+3%3A15&amp;version=KJV">Genesis 3:15</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Galatians+4%3A4&amp;version=KJV">Galatians 4:4</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Descendant of Abraham</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+22%3A18&amp;version=KJV">Genesis 22:18</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Galatians+3%3A16&amp;version=KJV">Galatians 3:16</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Descendant of Isaac</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+26%3A4&amp;version=KJV">Genesis 26:4</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+1%3A2&amp;version=KJV">Matthew 1:2</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Descendant of Jacob</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Numbers+24%3A17&amp;version=KJV">Numbers 24:17</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+1%3A2&amp;version=KJV">Matthew 1:2</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>From the tribe of Judah</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+49%3A10&amp;version=KJV">Genesis 49:10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+7%3A14&amp;version=KJV">Hebrews 7:14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Descendant of Jesse</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+11%3A1&amp;version=KJV">Isaiah 11:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Romans+15%3A12&amp;version=KJV">Romans 15:12</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Heir to David's throne</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=2+Samuel+7%3A12-16&amp;version=KJV">2 Samuel 7:12-16</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+1%3A32-33&amp;version=KJV">Luke 1:32-33</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The righteous Branch of David</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Jeremiah+23%3A5-6&amp;version=KJV">Jeremiah 23:5-6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Romans+1%3A3-4&amp;version=KJV">Romans 1:3-4</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Son of God</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+2%3A7&amp;version=KJV">Psalm 2:7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+1%3A5&amp;version=KJV">Hebrews 1:5</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>God Himself coming to His people</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+9%3A6-7&amp;version=KJV">Isaiah 9:6-7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+1%3A1-14&amp;version=KJV">John 1:1-14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His origins are from eternity</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Micah+5%3A2&amp;version=KJV">Micah 5:2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+8%3A58&amp;version=KJV">John 8:58</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="birth-and-childhood" tabindex="-1" aria-labelledby="birth-and-childhood-heading">
+          <h3 class="section-heading" id="birth-and-childhood-heading">Birth and childhood</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Born of a virgin</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+7%3A14&amp;version=KJV">Isaiah 7:14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+1%3A22-23&amp;version=KJV">Matthew 1:22-23</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Called Immanuel, God with us</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+7%3A14&amp;version=KJV">Isaiah 7:14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+1%3A23&amp;version=KJV">Matthew 1:23</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Born in Bethlehem</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Micah+5%3A2&amp;version=KJV">Micah 5:2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A1-6&amp;version=KJV">Matthew 2:1-6</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A star associated with His coming</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Numbers+24%3A17&amp;version=KJV">Numbers 24:17</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A2&amp;version=KJV">Matthew 2:2</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Nations bringing gifts, including gold and frankincense</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+60%3A6&amp;version=KJV">Isaiah 60:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A11&amp;version=KJV">Matthew 2:11</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Mourning over slain children</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Jeremiah+31%3A15&amp;version=KJV">Jeremiah 31:15</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A16-18&amp;version=KJV">Matthew 2:16-18</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Called out of Egypt</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hosea+11%3A1&amp;version=KJV">Hosea 11:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+2%3A14-15&amp;version=KJV">Matthew 2:14-15</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Coming within a specified prophetic period</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Daniel+9%3A24-27&amp;version=KJV">Daniel 9:24-27</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Galatians+4%3A4&amp;version=KJV">Galatians 4:4</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="preparation" tabindex="-1" aria-labelledby="preparation-heading">
+          <h3 class="section-heading" id="preparation-heading">Preparation for ministry</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>A voice preparing the way in the wilderness</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+40%3A3-5&amp;version=KJV">Isaiah 40:3-5</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+3%3A1-3&amp;version=KJV">Matthew 3:1-3</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A messenger preceding the Lord</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Malachi+3%3A1&amp;version=KJV">Malachi 3:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+11%3A10&amp;version=KJV">Matthew 11:10</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A forerunner in the spirit of Elijah</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Malachi+4%3A5-6&amp;version=KJV">Malachi 4:5-6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+1%3A17&amp;version=KJV">Luke 1:17</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Spirit of God resting upon Him</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+11%3A2&amp;version=KJV">Isaiah 11:2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+3%3A16&amp;version=KJV">Matthew 3:16</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Anointed by God</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+61%3A1&amp;version=KJV">Isaiah 61:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+10%3A38&amp;version=KJV">Acts 10:38</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="life-and-ministry" tabindex="-1" aria-labelledby="life-and-ministry-heading">
+          <h3 class="section-heading" id="life-and-ministry-heading">Life and ministry</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Ministry beginning in Galilee</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+9%3A1-2&amp;version=KJV">Isaiah 9:1-2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+4%3A12-16&amp;version=KJV">Matthew 4:12-16</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A prophet like Moses</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Deuteronomy+18%3A15-19&amp;version=KJV">Deuteronomy 18:15-19</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+3%3A22-23&amp;version=KJV">Acts 3:22-23</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Proclaiming good news to the poor</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+61%3A1-2&amp;version=KJV">Isaiah 61:1-2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+4%3A17-21&amp;version=KJV">Luke 4:17-21</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Setting captives free</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+61%3A1&amp;version=KJV">Isaiah 61:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+4%3A18&amp;version=KJV">Luke 4:18</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Opening the eyes of the blind</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+35%3A5&amp;version=KJV">Isaiah 35:5</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+11%3A5&amp;version=KJV">Matthew 11:5</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Opening the ears of the deaf</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+35%3A5&amp;version=KJV">Isaiah 35:5</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Mark+7%3A32-37&amp;version=KJV">Mark 7:32-37</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Healing the lame and mute</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+35%3A6&amp;version=KJV">Isaiah 35:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+15%3A30-31&amp;version=KJV">Matthew 15:30-31</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Bearing people's sicknesses</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A4&amp;version=KJV">Isaiah 53:4</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+8%3A16-17&amp;version=KJV">Matthew 8:16-17</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Ministering with gentleness</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+42%3A1-4&amp;version=KJV">Isaiah 42:1-4</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+12%3A15-21&amp;version=KJV">Matthew 12:15-21</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Teaching in parables</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+78%3A2&amp;version=KJV">Psalm 78:2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+13%3A34-35&amp;version=KJV">Matthew 13:34-35</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>People hearing but not understanding</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+6%3A9-10&amp;version=KJV">Isaiah 6:9-10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+13%3A14-15&amp;version=KJV">Matthew 13:14-15</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A light to the Gentiles</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&amp;version=KJV">Isaiah 49:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+2%3A30-32&amp;version=KJV">Luke 2:30-32</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Good Shepherd</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Ezekiel+34%3A23-24&amp;version=KJV">Ezekiel 34:23-24</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+10%3A11&amp;version=KJV">John 10:11</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Zeal for God's house</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+69%3A9&amp;version=KJV">Psalm 69:9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+2%3A13-17&amp;version=KJV">John 2:13-17</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Lord coming to His temple</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Malachi+3%3A1&amp;version=KJV">Malachi 3:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+21%3A12-13&amp;version=KJV">Matthew 21:12-13</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Children offering Him praise</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+8%3A2&amp;version=KJV">Psalm 8:2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+21%3A15-16&amp;version=KJV">Matthew 21:15-16</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="rejection-and-betrayal" tabindex="-1" aria-labelledby="rejection-and-betrayal-heading">
+          <h3 class="section-heading" id="rejection-and-betrayal-heading">Rejection and betrayal</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Despised and rejected</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A3&amp;version=KJV">Isaiah 53:3</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+1%3A11&amp;version=KJV">John 1:11</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His message not believed</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A1&amp;version=KJV">Isaiah 53:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+12%3A37-38&amp;version=KJV">John 12:37-38</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Rejected by His brothers</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+69%3A8&amp;version=KJV">Psalm 69:8</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+7%3A5&amp;version=KJV">John 7:5</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Hated without cause</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+69%3A4&amp;version=KJV">Psalm 69:4</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+15%3A24-25&amp;version=KJV">John 15:24-25</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>A stone of stumbling</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+8%3A14&amp;version=KJV">Isaiah 8:14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Peter+2%3A7-8&amp;version=KJV">1 Peter 2:7-8</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The stone rejected by the builders</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+118%3A22-23&amp;version=KJV">Psalm 118:22-23</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+21%3A42&amp;version=KJV">Matthew 21:42</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Entering Jerusalem on a donkey</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+9%3A9&amp;version=KJV">Zechariah 9:9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+21%3A4-9&amp;version=KJV">Matthew 21:4-9</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Welcomed in the name of the Lord</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+118%3A25-26&amp;version=KJV">Psalm 118:25-26</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+21%3A9&amp;version=KJV">Matthew 21:9</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Betrayed by a close friend</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+41%3A9&amp;version=KJV">Psalm 41:9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+13%3A18-26&amp;version=KJV">John 13:18-26</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Betrayed for thirty pieces of silver</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+11%3A12&amp;version=KJV">Zechariah 11:12</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A14-16&amp;version=KJV">Matthew 26:14-16</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Betrayal money thrown into the house of the Lord</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+11%3A13&amp;version=KJV">Zechariah 11:13</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A5&amp;version=KJV">Matthew 27:5</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Betrayal money associated with a potter</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+11%3A13&amp;version=KJV">Zechariah 11:13</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A7-10&amp;version=KJV">Matthew 27:7-10</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His disciples scattered</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+13%3A7&amp;version=KJV">Zechariah 13:7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A31-56&amp;version=KJV">Matthew 26:31-56</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Rulers conspiring against Him</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+2%3A1-2&amp;version=KJV">Psalm 2:1-2</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+4%3A25-28&amp;version=KJV">Acts 4:25-28</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His betrayer replaced</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+109%3A8&amp;version=KJV">Psalm 109:8</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+1%3A20-26&amp;version=KJV">Acts 1:20-26</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="trial-and-suffering" tabindex="-1" aria-labelledby="trial-and-suffering-heading">
+          <h3 class="section-heading" id="trial-and-suffering-heading">Trial and suffering</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Accused by false witnesses</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+35%3A11&amp;version=KJV">Psalm 35:11</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A59-61&amp;version=KJV">Matthew 26:59-61</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Silent before His accusers</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A7&amp;version=KJV">Isaiah 53:7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A12-14&amp;version=KJV">Matthew 27:12-14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Struck and beaten</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+50%3A6&amp;version=KJV">Isaiah 50:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+26%3A67&amp;version=KJV">Matthew 26:67</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Spat upon</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+50%3A6&amp;version=KJV">Isaiah 50:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A30&amp;version=KJV">Matthew 27:30</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Severely disfigured</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+52%3A14&amp;version=KJV">Isaiah 52:14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A26-30&amp;version=KJV">Matthew 27:26-30</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Mocked and insulted</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A6-7&amp;version=KJV">Psalm 22:6-7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A39-44&amp;version=KJV">Matthew 27:39-44</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Suffering despite His innocence</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&amp;version=KJV">Isaiah 53:9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Peter+2%3A22-23&amp;version=KJV">1 Peter 2:22-23</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="crucifixion-and-atoning-death" tabindex="-1" aria-labelledby="crucifixion-and-atoning-death-heading">
+          <h3 class="section-heading" id="crucifixion-and-atoning-death-heading">Crucifixion and atoning death</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>The serpent bruising His heel</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+3%3A15&amp;version=KJV">Genesis 3:15</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+2%3A14&amp;version=KJV">Hebrews 2:14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His hands and feet pierced</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A16&amp;version=KJV">Psalm 22:16</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+20%3A25-27&amp;version=KJV">John 20:25-27</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Pierced for our transgressions</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A5&amp;version=KJV">Isaiah 53:5</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Peter+2%3A24&amp;version=KJV">1 Peter 2:24</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Numbered with transgressors</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A12&amp;version=KJV">Isaiah 53:12</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A37&amp;version=KJV">Luke 22:37</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Executed alongside criminals</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A12&amp;version=KJV">Isaiah 53:12</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+23%3A32-33&amp;version=KJV">Luke 23:32-33</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>People shaking their heads at Him</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A7&amp;version=KJV">Psalm 22:7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A39&amp;version=KJV">Matthew 27:39</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Mocked for trusting God to deliver Him</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A8&amp;version=KJV">Psalm 22:8</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A43&amp;version=KJV">Matthew 27:43</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His garments divided</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A18&amp;version=KJV">Psalm 22:18</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+19%3A23-24&amp;version=KJV">John 19:23-24</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Lots cast for His clothing</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A18&amp;version=KJV">Psalm 22:18</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+19%3A24&amp;version=KJV">John 19:24</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Suffering extreme thirst</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A15&amp;version=KJV">Psalm 22:15</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+19%3A28&amp;version=KJV">John 19:28</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Given gall and vinegar</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+69%3A21&amp;version=KJV">Psalm 69:21</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A34-48&amp;version=KJV">Matthew 27:34-48</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Interceding for transgressors</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A12&amp;version=KJV">Isaiah 53:12</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+23%3A34&amp;version=KJV">Luke 23:34</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Crying out about being forsaken by God</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A1&amp;version=KJV">Psalm 22:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A46&amp;version=KJV">Matthew 27:46</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Committing His spirit to God</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+31%3A5&amp;version=KJV">Psalm 31:5</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+23%3A46&amp;version=KJV">Luke 23:46</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>None of His bones broken</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+34%3A20&amp;version=KJV">Psalm 34:20</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+19%3A33-36&amp;version=KJV">John 19:33-36</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>People looking upon Him whom they pierced</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+12%3A10&amp;version=KJV">Zechariah 12:10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+19%3A34-37&amp;version=KJV">John 19:34-37</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Bearing the sins of others</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A6&amp;version=KJV">Isaiah 53:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Peter+2%3A24-25&amp;version=KJV">1 Peter 2:24-25</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Becoming a guilt offering</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A10&amp;version=KJV">Isaiah 53:10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+10%3A10-14&amp;version=KJV">Hebrews 10:10-14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Justifying many through His suffering</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A11&amp;version=KJV">Isaiah 53:11</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Romans+5%3A18-19&amp;version=KJV">Romans 5:18-19</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Messiah being cut off</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Daniel+9%3A26&amp;version=KJV">Daniel 9:26</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+23%3A46&amp;version=KJV">Luke 23:46</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Establishing a new covenant</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Jeremiah+31%3A31-34&amp;version=KJV">Jeremiah 31:31-34</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Luke+22%3A20&amp;version=KJV">Luke 22:20</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Providing cleansing from sin</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Zechariah+13%3A1&amp;version=KJV">Zechariah 13:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+John+1%3A7&amp;version=KJV">1 John 1:7</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="burial-and-resurrection" tabindex="-1" aria-labelledby="burial-and-resurrection-heading">
+          <h3 class="section-heading" id="burial-and-resurrection-heading">Burial and resurrection</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Buried with the rich</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A9&amp;version=KJV">Isaiah 53:9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+27%3A57-60&amp;version=KJV">Matthew 27:57-60</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Not abandoned to Sheol</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+16%3A10&amp;version=KJV">Psalm 16:10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+2%3A25-31&amp;version=KJV">Acts 2:25-31</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>His body not undergoing decay</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+16%3A10&amp;version=KJV">Psalm 16:10</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+13%3A35-37&amp;version=KJV">Acts 13:35-37</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Living again after becoming a guilt offering</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+53%3A10-11&amp;version=KJV">Isaiah 53:10-11</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Romans+6%3A9-10&amp;version=KJV">Romans 6:9-10</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Declaring God's name to His brothers</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+22%3A22&amp;version=KJV">Psalm 22:22</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+2%3A11-12&amp;version=KJV">Hebrews 2:11-12</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Crushing the serpent's head</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+3%3A15&amp;version=KJV">Genesis 3:15</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+2%3A14-15&amp;version=KJV">Hebrews 2:14-15</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="ascension-and-exaltation" tabindex="-1" aria-labelledby="ascension-and-exaltation-heading">
+          <h3 class="section-heading" id="ascension-and-exaltation-heading">Ascension and exaltation</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Ascending on high</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+68%3A18&amp;version=KJV">Psalm 68:18</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Ephesians+4%3A8-10&amp;version=KJV">Ephesians 4:8-10</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Seated at God's right hand</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+110%3A1&amp;version=KJV">Psalm 110:1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+1%3A3-13&amp;version=KJV">Hebrews 1:3-13</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>An eternal priest after the order of Melchizedek</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Psalm+110%3A4&amp;version=KJV">Psalm 110:4</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+7%3A15-17&amp;version=KJV">Hebrews 7:15-17</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Highly exalted</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+52%3A13&amp;version=KJV">Isaiah 52:13</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Philippians+2%3A9-11&amp;version=KJV">Philippians 2:9-11</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Becoming the cornerstone</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+28%3A16&amp;version=KJV">Isaiah 28:16</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Peter+2%3A6&amp;version=KJV">1 Peter 2:6</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Receiving authority over the nations</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Daniel+7%3A13-14&amp;version=KJV">Daniel 7:13-14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+28%3A18&amp;version=KJV">Matthew 28:18</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Pouring out the Holy Spirit</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Joel+2%3A28-29&amp;version=KJV">Joel 2:28-29</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+2%3A16-33&amp;version=KJV">Acts 2:16-33</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Bringing salvation to the Gentiles</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Isaiah+49%3A6&amp;version=KJV">Isaiah 49:6</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Acts+13%3A46-47&amp;version=KJV">Acts 13:46-47</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section" id="types-and-foreshadowings" tabindex="-1" aria-labelledby="types-and-foreshadowings-heading">
+          <h3 class="section-heading" id="types-and-foreshadowings-heading">Prophetic types and foreshadowings</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4>Adam as the representative of humanity</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+3&amp;version=KJV">Genesis 3</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Romans+5%3A14-19&amp;version=KJV">Romans 5:14-19</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Melchizedek as priest and king</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+14%3A18-20&amp;version=KJV">Genesis 14:18-20</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+7&amp;version=KJV">Hebrews 7</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Isaac offered as a sacrifice</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Genesis+22%3A1-14&amp;version=KJV">Genesis 22:1-14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+11%3A17-19&amp;version=KJV">Hebrews 11:17-19</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Passover lamb</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Exodus+12&amp;version=KJV">Exodus 12</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Corinthians+5%3A7&amp;version=KJV">1 Corinthians 5:7</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The manna from heaven</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Exodus+16&amp;version=KJV">Exodus 16</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+6%3A32-35&amp;version=KJV">John 6:32-35</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The rock providing water</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Exodus+17%3A1-7&amp;version=KJV">Exodus 17:1-7</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Corinthians+10%3A4&amp;version=KJV">1 Corinthians 10:4</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The bronze serpent lifted up</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Numbers+21%3A8-9&amp;version=KJV">Numbers 21:8-9</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=John+3%3A14-15&amp;version=KJV">John 3:14-15</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The sacrificial system</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Leviticus+1&amp;version=KJV">Leviticus 1</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+10%3A1-14&amp;version=KJV">Hebrews 10:1-14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The Day of Atonement</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Leviticus+16&amp;version=KJV">Leviticus 16</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Hebrews+9%3A11-14&amp;version=KJV">Hebrews 9:11-14</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>Jonah's three days in the fish</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Jonah+1%3A17&amp;version=KJV">Jonah 1:17</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Matthew+12%3A39-40&amp;version=KJV">Matthew 12:39-40</a></dd>
+                </div>
+              </dl>
+            </li>
+            <li class="entry">
+              <h4>The offering of firstfruits</h4>
+              <dl class="references">
+                <div>
+                  <dt>Old Testament source</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=Leviticus+23%3A9-14&amp;version=KJV">Leviticus 23:9-14</a></dd>
+                </div>
+                <div>
+                  <dt>New Testament fulfillment or connection</dt>
+                  <dd><a href="https://www.biblegateway.com/passage/?search=1+Corinthians+15%3A20-23&amp;version=KJV">1 Corinthians 15:20-23</a></dd>
+                </div>
+              </dl>
+            </li>
+          </ul>
+        </section>
+
+        <section class="study-section passages" id="key-passages" tabindex="-1" aria-labelledby="key-passages-heading">
+          <h3 class="section-heading" id="key-passages-heading">Key passages</h3>
+          <ul class="entries" role="list">
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Genesis+3%3A15&amp;version=KJV">Genesis 3:15</a></h4>
+              <p>The first promise of a Redeemer, often called the Protoevangelium.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Psalm+22&amp;version=KJV">Psalm 22</a></h4>
+              <p>The suffering and vindication of the Messiah.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Psalm+110&amp;version=KJV">Psalm 110</a></h4>
+              <p>The Messiah as Lord, King and eternal Priest.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+7%3A14&amp;version=KJV">Isaiah 7:14</a></h4>
+              <p>The virgin birth.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+9%3A1-7&amp;version=KJV">Isaiah 9:1-7</a></h4>
+              <p>The coming divine King.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+11%3A1-10&amp;version=KJV">Isaiah 11:1-10</a></h4>
+              <p>The righteous Branch of Jesse.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+42%3A1-9&amp;version=KJV">Isaiah 42:1-9</a></h4>
+              <p>The character and mission of God's Servant.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+49%3A1-7&amp;version=KJV">Isaiah 49:1-7</a></h4>
+              <p>Salvation extending to the nations.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+50%3A4-9&amp;version=KJV">Isaiah 50:4-9</a></h4>
+              <p>The obedience and suffering of the Servant.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+52%3A13-15%3B+Isaiah+53&amp;version=KJV">Isaiah 52:13-15 and Isaiah 53</a></h4>
+              <p>The substitutionary death and vindication of the Messiah.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Isaiah+61%3A1-2&amp;version=KJV">Isaiah 61:1-2</a></h4>
+              <p>The Messiah's anointed ministry.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Daniel+9%3A24-27&amp;version=KJV">Daniel 9:24-27</a></h4>
+              <p>The timing and death of the Messiah.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Micah+5%3A2-5&amp;version=KJV">Micah 5:2-5</a></h4>
+              <p>His birthplace and eternal origins.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Zechariah+9%3A9&amp;version=KJV">Zechariah 9:9</a></h4>
+              <p>His humble entrance into Jerusalem.</p>
+            </li>
+            <li class="entry">
+              <h4><a href="https://www.biblegateway.com/passage/?search=Malachi+3%3A1-3&amp;version=KJV">Malachi 3:1-3</a></h4>
+              <p>His forerunner and coming to the temple.</p>
+            </li>
+          </ul>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>First Advent Prophecies</p>
+      <a class="utility-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      <p>Suggest corrections or additions by opening a pull request on <a href="https://github.com/timunrau/first-advent-prophecies">GitHub</a>. Please cite the relevant Old Testament (OT) and New Testament (NT) references.</p>
+    </div>
+  </footer>
+
+  <script>
+    const filterForm = document.querySelector('.filter');
+    const queryInput = document.getElementById('query');
+    const sectionFilter = document.getElementById('section-filter');
+    const searchStatus = document.getElementById('search-status');
+    const contentsLinks = [...document.querySelectorAll('.contents a')];
+
+    function normalize(value) {
+      return value.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+        .replace(/[‐‑‒–—−]/g, '-').replace(/[‘’]/g, "'")
+        .replace(/\s*([:-])\s*/g, '$1').replace(/\s+/g, ' ').trim();
+    }
+
+    const sections = [...document.querySelectorAll('.study-section')].map(element => {
+      const title = element.querySelector('h3').textContent;
+      const entries = [...element.querySelectorAll('.entry')].map(entry => ({
+        element: entry,
+        text: normalize(entry.innerText)
+      }));
+      sectionFilter.add(new Option(title, element.id));
+      return { element, entries };
+    });
+
+    const total = sections.reduce((sum, section) => sum + section.entries.length, 0);
+
+    function updateResults() {
+      const query = normalize(queryInput.value);
+      const sectionId = sectionFilter.value;
+      const terms = query ? query.split(' ') : [];
+      const filtering = terms.length > 0 || Boolean(sectionId);
+      let visibleCount = 0;
+
+      for (const { element, entries } of sections) {
+        const included = !sectionId || element.id === sectionId;
+        let sectionCount = 0;
+
+        for (const entry of entries) {
+          const matches = included && terms.every(term => entry.text.includes(term));
+          entry.element.hidden = !matches;
+          if (matches) sectionCount += 1;
+        }
+
+        element.hidden = filtering && (!included || (terms.length > 0 && sectionCount === 0));
+        visibleCount += sectionCount;
+      }
+
+      searchStatus.textContent = visibleCount
+        ? `Showing ${visibleCount} of ${total} entries`
+        : 'No entries match the current filters.';
+    }
+
+    function revealSection(hash) {
+      const section = sections.find(({ element }) => '#' + element.id === hash);
+      if (section?.element.hidden || section?.entries.some(entry => entry.element.hidden)) {
+        filterForm.reset();
+        updateResults();
+      }
+      for (const link of contentsLinks) {
+        if (link.hash === hash) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+      return section?.element;
+    }
+
+    filterForm.hidden = false;
+    filterForm.addEventListener('submit', event => {
+      event.preventDefault();
+      updateResults();
+    });
+    queryInput.addEventListener('input', updateResults);
+    sectionFilter.addEventListener('change', updateResults);
+    document.getElementById('clear-filters').addEventListener('click', () => {
+      filterForm.reset();
+      updateResults();
+    });
+    updateResults();
+
+    document.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
+          event.ctrlKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest('a[href^="#"]');
+      if (link) revealSection(link.hash);
+    });
+    window.addEventListener('hashchange', () => {
+      const section = revealSection(location.hash);
+      section?.scrollIntoView();
+    });
+    revealSection(location.hash);
+  </script>
+</body>
+</html>
