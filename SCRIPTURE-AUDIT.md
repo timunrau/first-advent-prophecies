@@ -134,9 +134,9 @@ The numbered study entries follow the original order and match the line numbers 
 14. **Zechariah 9:9** (TSV line 123). Zechariah addresses Jerusalem and depicts its arriving king as humble on a donkey. Matthew 21 explicitly invokes the oracle.
 15. **Malachi 3:1-3** (TSV line 124). The first verse distinguishes the preparatory messenger from the Lord’s arrival, and verses 2–3 give the refining images and name the Levites.
 
-## Christmas readings
+## Christmas readings in the original plan
 
-All 12 readings and the prologue retain their passages and positions. The heading now says “The Christmas story” because the two Gospels provide the order within their own accounts, while the timing of some events across the accounts is uncertain.
+This inventory documents the original prologue and 12 readings. The expanded plan covers all of Matthew 1–2 and Luke 1–2, opens with John 1:1–18, and reads Luke 3:23–38 alongside Matthew’s genealogy as background. See the [current reading plan](README.md#christmas-reading-plan).
 
 **Prologue. Opening: the Word became flesh** (John 1:1-18). Verse 14 supplies the title, and the prologue frames the Word’s becoming flesh with his life with God and John’s witness.
 

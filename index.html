@@ -59,37 +59,18 @@
       font: 400 clamp(1.85rem, 4vw, 2.75rem)/1.12 var(--serif);
       letter-spacing: -.025em;
     }
-    .prologue {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: 0 1rem;
-      margin-top: 1.3rem;
-    }
-    .prologue h3 { color: var(--evergreen); font-size: 1.07rem; }
-    .prologue a { display: inline-flex; align-items: center; min-height: 44px; }
+    .reading-background { margin-top: 1rem; }
+    .reading-group h3 { color: var(--evergreen); font-size: 1.07rem; }
+    .reading-links { display: flex; flex-wrap: wrap; column-gap: 1rem; }
+    .reading-links a { display: inline-flex; align-items: center; min-height: 44px; }
     .readings {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: .25rem clamp(1.5rem, 4vw, 3rem);
-      margin: .3rem 0 0;
-      padding-left: 1.6rem;
+      list-style: none;
+      margin: .75rem 0 0;
+      padding: 0;
     }
-    .readings li::marker { color: var(--evergreen); }
-    .readings a {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      gap: .15rem .65rem;
-      align-content: start;
-      height: 100%;
-      min-height: 44px;
-      padding: .45rem .15rem;
-      text-decoration: none;
-    }
-    .reading-scene { color: var(--ink); }
-    .reading-reference { text-decoration: underline; text-underline-offset: .18em; }
-    .readings a:hover .reading-scene { color: var(--wine); }
     .study-layout {
       display: grid;
       grid-template-columns: 13rem minmax(0, 1fr);
@@ -166,7 +147,7 @@
       body { background: white; color: black; }
       .wrap { width: 100%; }
       .study-layout { display: block; }
-      .readings li, .prologue, tr { break-inside: avoid; }
+      .reading-group, tr { break-inside: avoid; }
       .section-heading { break-after: avoid; }
     }
 
@@ -188,85 +169,100 @@
   <main id="main-content" tabindex="-1">
     <section class="wrap christmas" id="christmas-story" tabindex="-1" aria-labelledby="christmas-heading">
       <h2 class="study-heading" id="christmas-heading">The Christmas story</h2>
-      <div class="prologue">
-        <h3>Opening: the Word became flesh</h3>
-        <a href="https://timunrau.github.io/instant-bible/John/1/1-18?version=BSB">John 1:1–18</a>
+      <div class="reading-background">
+        <div class="reading-group">
+          <h3>The Word became flesh</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/John/1/1-18?version=BSB">John 1:1–18</a>
+          </p>
+        </div>
+        <div class="reading-group">
+          <h3>Luke’s Gospel preface</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/1/1-4?version=BSB">Luke 1:1–4</a>
+          </p>
+        </div>
+        <div class="reading-group">
+          <h3>Background reading · Jesus’ genealogies</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Matthew/1/1-17?version=BSB">Matthew 1:1–17</a>
+            <a href="https://timunrau.github.io/instant-bible/Luke/3/23-38?version=BSB">Luke 3:23–38</a>
+          </p>
+        </div>
       </div>
 
-      <ol class="readings">
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/1/5-25?version=BSB">
-            <span class="reading-scene">Zechariah and the angel</span>
-            <span class="reading-reference">Luke 1:5–25</span>
-          </a>
+      <ul class="readings" role="list" aria-label="Readings by event">
+        <li class="reading-group">
+          <h3>Gabriel foretells John’s birth</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/1/5-25?version=BSB">Luke 1:5–25</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/1/26-38?version=BSB">
-            <span class="reading-scene">Gabriel visits Mary</span>
-            <span class="reading-reference">Luke 1:26–38</span>
-          </a>
+        <li class="reading-group">
+          <h3>Announcements to Mary and Joseph</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/1/26-38?version=BSB">Luke 1:26–38</a>
+            <a href="https://timunrau.github.io/instant-bible/Matthew/1/18-24?version=BSB">Matthew 1:18–24</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/1/39-56?version=BSB">
-            <span class="reading-scene">Mary visits Elizabeth</span>
-            <span class="reading-reference">Luke 1:39–56</span>
-          </a>
+        <li class="reading-group">
+          <h3>Mary visits Elizabeth and praises God</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/1/39-56?version=BSB">Luke 1:39–56</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/1/57-80?version=BSB">
-            <span class="reading-scene">John’s birth and Zechariah’s prophecy</span>
-            <span class="reading-reference">Luke 1:57–80</span>
-          </a>
+        <li class="reading-group">
+          <h3>John’s birth and Zechariah’s prophecy</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/1/57-80?version=BSB">Luke 1:57–80</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Matthew/1/18-25?version=BSB">
-            <span class="reading-scene">Joseph’s dream and the birth of Jesus</span>
-            <span class="reading-reference">Matthew 1:18–25</span>
-          </a>
+        <li class="reading-group">
+          <h3>Jesus’ birth in Bethlehem</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Matthew/1/25?version=BSB">Matthew 1:25</a>
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/1-7?version=BSB">Luke 2:1–7</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/2/1-7?version=BSB">
-            <span class="reading-scene">Jesus is born in Bethlehem</span>
-            <span class="reading-reference">Luke 2:1–7</span>
-          </a>
+        <li class="reading-group">
+          <h3>Angels and shepherds</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/8-20?version=BSB">Luke 2:8–20</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/2/8-20?version=BSB">
-            <span class="reading-scene">Angels and shepherds</span>
-            <span class="reading-reference">Luke 2:8–20</span>
-          </a>
+        <li class="reading-group">
+          <h3>Jesus is named, then presented at the temple</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/21?version=BSB">Luke 2:21</a>
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/22-38?version=BSB">Luke 2:22–38</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/2/21-38?version=BSB">
-            <span class="reading-scene">Jesus is named, then presented at the temple</span>
-            <span class="reading-reference">Luke 2:21–38</span>
-          </a>
+        <li class="reading-group">
+          <h3>The Magi visit Jesus</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Matthew/2/1-12?version=BSB">Matthew 2:1–12</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Matthew/2/1-12?version=BSB">
-            <span class="reading-scene">The Magi visit</span>
-            <span class="reading-reference">Matthew 2:1–12</span>
-          </a>
+        <li class="reading-group">
+          <h3>The flight to Egypt and Herod’s violence</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Matthew/2/13-18?version=BSB">Matthew 2:13–18</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Matthew/2/13-18?version=BSB">
-            <span class="reading-scene">The flight to Egypt and Herod’s violence</span>
-            <span class="reading-reference">Matthew 2:13–18</span>
-          </a>
+        <li class="reading-group">
+          <h3>The family settles in Nazareth</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Matthew/2/19-23?version=BSB">Matthew 2:19–23</a>
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/39-40?version=BSB">Luke 2:39–40</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Matthew/2/19-23?version=BSB">
-            <span class="reading-scene">The family returns and settles in Nazareth</span>
-            <span class="reading-reference">Matthew 2:19–23</span>
-          </a>
+        <li class="reading-group">
+          <h3>Jesus at the temple at age twelve</h3>
+          <p class="reading-links">
+            <a href="https://timunrau.github.io/instant-bible/Luke/2/41-52?version=BSB">Luke 2:41–52</a>
+          </p>
         </li>
-        <li>
-          <a href="https://timunrau.github.io/instant-bible/Luke/2/39-52?version=BSB">
-            <span class="reading-scene">Jesus in the temple as a boy</span>
-            <span class="reading-reference">Luke 2:39–52</span>
-          </a>
-        </li>
-      </ol>
+      </ul>
     </section>
 
     <div class="wrap study-layout">

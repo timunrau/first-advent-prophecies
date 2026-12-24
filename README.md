@@ -1,10 +1,10 @@
 # First Advent Prophecies
 
-A Christmas Bible study with a chronological Gospel reading plan and a searchable study of Old and New Testament connections. [Open the published study](https://timunrau.github.io/first-advent-prophecies/).
+A Christmas Bible study with a Gospel reading plan grouped by event and a searchable study of Old and New Testament connections. [Open the published study](https://timunrau.github.io/first-advent-prophecies/).
 
 ## Christmas reading plan
 
-**The Christmas story** opens with John 1:1–18 as a prologue on the Word becoming flesh. Twelve readings from Matthew and Luke then follow the announcements leading up to Jesus’ birth, his birth in Bethlehem, and his early years. The Gospel accounts overlap, and the exact sequence of some events is uncertain.
+**The Christmas story** opens with John 1:1–18 on the Word becoming flesh, followed by Luke’s Gospel preface (Luke 1:1–4) and both genealogies (Matthew 1:1–17 and Luke 3:23–38) as background readings. Luke records his genealogy later in his Gospel. The plan covers every verse of Matthew 1–2 and Luke 1–2, bringing related passages together from the announcements through Jesus’ visit to the temple at age twelve. The timing of some scenes across the accounts is uncertain.
 
 ## Prophecy and foreshadowing
 
