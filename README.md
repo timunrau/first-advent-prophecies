@@ -10,8 +10,6 @@ A Christmas Bible study with a chronological Gospel reading plan and a searchabl
 
 The study pairs an Old Testament source with a New Testament fulfillment or connection for each of the 109 supplied entries. Ten sections follow Jesus’ life from ancestry and birth through ascension and exaltation and include a section on prophetic types and foreshadowings. **Key passages** gives 15 Old Testament readings with a short explanation of each.
 
-The entries reflect the supplied study connections. Interpretations and counts of messianic prophecies vary, and some Old Testament passages have an immediate historical setting as well as a messianic reading.
-
 Bible references in both parts of the site open on Bible Gateway in the King James Version (KJV). Use the contents to jump to a section, or use the search and section filter to find a claim, passage, or topic.
 
 ## Preview locally
