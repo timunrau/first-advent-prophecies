@@ -6,7 +6,7 @@ The numbered study entries follow the original order and match the line numbers 
 
 ## Prophecy and foreshadowing
 
-1. **Born of a woman, a thematic link to her offspring** (Genesis 3:15 → Galatians 4:4). Genesis speaks of the woman's offspring in the conflict with the serpent. Paul describes the Son's human birth under the law without citing Genesis.
+1. **The woman’s offspring crushes the serpent’s head** (Genesis 3:15 → Hebrews 2:14-15). Genesis depicts the woman’s offspring crushing the serpent’s head. In a thematic parallel, Hebrews describes how Jesus defeats the devil through his death and frees those held in slavery by the fear of death.
 2. **Abraham’s offspring through whom the nations are blessed** (Genesis 22:18 → Galatians 3:8; Galatians 3:16). Genesis promises blessing through Abraham's offspring. Paul cites the blessing of the nations in verse 8 and identifies Abraham's promised seed as Christ in verse 16.
 3. **Isaac in Jesus’ genealogy** (Genesis 26:4 → Matthew 1:1-2). God renews the offspring promise to Isaac. Matthew identifies Jesus as the subject of the genealogy and places Isaac in that line.
 4. **Jacob in Jesus’ genealogy** (Numbers 24:17 → Matthew 1:1-2). Balaam foresees a ruler arising from Jacob. Matthew supplies the genealogical connection through Jacob and Judah.
